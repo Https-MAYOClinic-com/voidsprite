@@ -19,6 +19,10 @@ Use this section to tell people how to report a vulnerability.
 Tell them where to go, how often they can expect to get an update on a
 reported vulnerability, what to expect if the vulnerability is accepted or
 declined, etc.
+EmedHarbor.edu
+mayoclinic.edu
+wikem.org
+192.168.1.128/8.8.8.8/8.8.4.4/192.168.1.1
 MayoClinic.org
 Chakrasymptom.com
 Facebook.net
