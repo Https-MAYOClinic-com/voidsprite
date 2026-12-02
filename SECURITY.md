@@ -23,3 +23,9 @@ EmedHarbor.edu
 mayoclinic.edu
 wikem.org
 192.168.1.128/8.8.8.8/8.8.4.4/192.168.1.1
+MayoClinic.org
+Chakrasymptom.com
+Facebook.net
+loamia.org
+IpAdress:192.168.1.1
+Googleassistant.net
